@@ -279,6 +279,10 @@ td::before {
   }
 }
 
+td {
+  max-width: 300px;
+}
+
 #tally,
 #contact-section,
 #membership-details-section {
@@ -288,6 +292,9 @@ td::before {
 
 @media (max-width: 1250px) {
   .main {
+    max-width: unset;
+  }
+  td {
     max-width: unset;
   }
 }
